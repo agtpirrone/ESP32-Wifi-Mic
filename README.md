@@ -14,4 +14,4 @@ Para darle mayor autonomía, se creo una tarea de inicio en Windows para correr 
 • Verde: Todo listo, enviando audio a la IP configurada.
 • Azul: Recibiendo actualización de código vía ArduinoOTA.
 ## Requiere
-La libreria ‘WiFiManager.h’ de tzapu
+La libreria [‘WiFiManager.h’](https://github.com/tzapu/WiFiManager)de [tzapu](https://github.com/tzapu)
